@@ -706,16 +706,6 @@ section { padding: 96px 0; }
   margin-bottom: 24px;
   position: relative;
 }
-.testimonial-text::before {
-  content: '\201C';
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 3.5rem;
-  color: #E8DFD0;
-  position: absolute;
-  top: -20px;
-  left: -8px;
-  line-height: 1;
-}
 .testimonial-author {
   display: flex;
   align-items: center;
@@ -1177,6 +1167,8 @@ footer {
   nav.desktop-nav { display: none; }
   .btn-reserve-header { display: none; }
   .hamburger { display: flex; }
+
+  .hero-photo-img { object-position: 35% top; }
 
   section { padding: 72px 0; }
 
