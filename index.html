@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="横浜中区の美容室 hair atelier Lino。ナチュラルなヘアスタイルを得意とする4名のスタイリストが、あなたの毎日に少し特別なきれいをお届けします。丁寧なカウンセリングで理想のスタイルを実現。">
+  <meta name="keywords" content="美容室,横浜,中区,ナチュラル,ヘアカラー,ヘアカット,hair atelier Lino,ヘアサロン">
+  <meta property="og:title" content="hair atelier Lino | 横浜中区の美容室">
+  <meta property="og:description" content="横浜中区のナチュラル系ヘアサロン。丁寧なカウンセリングとあなたらしいスタイル提案で、毎日に少し特別なきれいを。">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#8B6F5E">
+  <title>hair atelier Lino | 横浜中区の美容室</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: { 100: '#F8F4ED', 200: '#F0E9DA', 300: '#E5D9C5' },
+            brown: {
+              200: '#C4A882', 300: '#A07C5E',
+              400: '#8B6F5E', 500: '#6B4F3A',
+              600: '#5C3D2E', 700: '#3D2B1F'
+            },
+            sage: {
+              200: '#B8CCAB', 300: '#96B389',
+              400: '#7A9E6B', 500: '#5E7A52'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#FAF7F2]">
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar">
+    🌿 &ensp;現在、新規のお客様のご予約を受け付けています。&ensp;
+    <a href="#cta">オンライン予約はこちら</a>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="site-header">
+    <a href="#" class="header-logo">
+      hair atelier Lino
+      <span>Yokohama Naka-ku</span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      <a href="#concept">CONCEPT</a>
+      <a href="#menu">MENU</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#staff">STAFF</a>
+      <a href="#access">ACCESS</a>
+      <a href="#cta" class="btn-reserve-header">RESERVE</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション">
+    <a href="#concept">CONCEPT</a>
+    <a href="#menu">MENU</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#staff">STAFF</a>
+    <a href="#access">ACCESS</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="#cta" class="btn-reserve-sp">オンライン予約</a>
+  </nav>
+
+  <!-- ===== HERO / FV ===== -->
+  <section id="hero" aria-label="ファーストビュー">
+    <div class="hero-img-area">
+      <!-- Photo by すしぱく from ぱくたそ (pakutaso.com) -->
+      <img
+        src="hero.png"
+        alt="hair atelier Lino トップ画像"
+        class="hero-photo-img"
+        loading="eager"
+      >
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-en-sub">hair atelier Lino — Yokohama</span>
+      <h1 class="hero-title">
+        毎日に、<br>
+        少し特別な<br>
+        きれいを。
+      </h1>
+      <p class="hero-subtitle">
+        横浜中区のナチュラルヘアサロン<br>
+        丁寧なカウンセリングで、あなたらしいスタイルを
+      </p>
+      <div class="hero-buttons" style="display:flex;align-items:center;flex-wrap:wrap;gap:0;">
+        <a href="#cta" class="btn-primary">
+          オンライン予約
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"/></svg>
+        </a>
+        <a href="#concept" class="btn-secondary">CONCEPT</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONCEPT ===== -->
+  <section id="concept">
+    <div class="container">
+      <div class="concept-grid">
+        <!-- Image -->
+        <div class="concept-image fade-up">
+          <div class="concept-img-placeholder">
+            <!-- Photo by Wilcle Nunes from Pexels -->
+            <img
+              src="salon-interior.png"
+              alt="hair atelier Linoのサロン内装"
+              loading="lazy"
+            >
+          </div>
+          <div class="concept-img-accent"></div>
+        </div>
+
+        <!-- Text -->
+        <div>
+          <span class="section-label fade-up">concept</span>
+          <h2 class="section-title-ja fade-up delay-1">
+            あなたらしさに<br>
+            寄り添うサロン
+          </h2>
+          <div class="section-divider fade-up delay-1"></div>
+          <p class="section-desc fade-up delay-2">
+            hair atelier Linoは、横浜中区に佇む小さなアトリエサロンです。<br><br>
+            忙しい毎日の中でも、ここにいる時間は「自分のための時間」として、<br>
+            ゆっくりと過ごしていただきたい。<br><br>
+            丁寧なカウンセリングと確かな技術で、<br>
+            あなたの内側から輝くスタイルをご提案します。
+          </p>
+
+          <div class="concept-values fade-up delay-3">
+            <div class="concept-value-item">
+              <span class="concept-value-num">01</span>
+              <div class="concept-value-text">
+                <h4>丁寧なカウンセリング</h4>
+                <p>ライフスタイルや髪のお悩みをじっくりヒアリング。<br>あなたに本当に合ったスタイルをご提案します。</p>
+              </div>
+            </div>
+            <div class="concept-value-item">
+              <span class="concept-value-num">02</span>
+              <div class="concept-value-text">
+                <h4>自然派ヘアケア</h4>
+                <p>髪と地肌に優しい薬剤を厳選。<br>美しさと健康を両立したヘアケアをお届けします。</p>
+              </div>
+            </div>
+            <div class="concept-value-item">
+              <span class="concept-value-num">03</span>
+              <div class="concept-value-text">
+                <h4>落ち着いた空間</h4>
+                <p>日常から切り離された静かな空間で、<br>心と髪のリフレッシュを体験してください。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="section-label fade-up">menu &amp; price</span>
+        <h2 class="section-title-ja fade-up delay-1">メニュー・料金</h2>
+        <div class="section-divider centered fade-up delay-1"></div>
+        <p class="section-desc fade-up delay-2">すべてのメニューは、カウンセリング込みの丁寧な施術です。</p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- カット -->
+        <div class="menu-card fade-up">
+          <div class="menu-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.848 8.25l1.536.887M7.848 8.25a3 3 0 11-5.196-3 3 3 0 015.196 3zm1.536.887a2.165 2.165 0 011.083 1.839c.005.351.054.695.14 1.024M9.384 9.137l2.077 1.199M7.848 15.75l1.536-.887m-1.536.887a3 3 0 11-5.196 3 3 3 0 015.196-3zm1.536-.887a2.165 2.165 0 001.083-1.838c.005-.352.054-.695.14-1.025m-1.223 2.863l2.077-1.199m0-3.328a4.323 4.323 0 012.068-1.379l5.325-1.628a4.5 4.5 0 012.48-.044l.803.215-7.794 4.5m-2.882-1.664A4.331 4.331 0 0010.607 12m3.736 0l7.794 4.5-.802.215a4.5 4.5 0 01-2.48-.043l-5.326-1.629a4.324 4.324 0 01-2.068-1.379M14.343 12l-2.882 1.664"/>
+            </svg>
+          </div>
+          <div class="menu-card-en">cut</div>
+          <div class="menu-card-ja">カット</div>
+          <div class="menu-price">¥4,950〜</div>
+          <div class="menu-price-sub">税込</div>
+          <div class="menu-desc">シャンプー・ブロー込み。<br>あなたの骨格・髪質に合わせた丁寧なカット。</div>
+        </div>
+
+        <!-- カラー -->
+        <div class="menu-card fade-up delay-1">
+          <div class="menu-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+            </svg>
+          </div>
+          <div class="menu-card-en">color</div>
+          <div class="menu-card-ja">ヘアカラー</div>
+          <div class="menu-price">¥7,700〜</div>
+          <div class="menu-price-sub">税込（全体カラー）</div>
+          <div class="menu-desc">地肌に優しい低刺激カラー。<br>トレンドカラーからナチュラルカラーまで対応。</div>
+        </div>
+
+        <!-- パーマ -->
+        <div class="menu-card fade-up delay-2">
+          <div class="menu-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/>
+            </svg>
+          </div>
+          <div class="menu-card-en">perm</div>
+          <div class="menu-card-ja">パーマ</div>
+          <div class="menu-price">¥9,900〜</div>
+          <div class="menu-price-sub">税込</div>
+          <div class="menu-desc">やわらかいナチュラルウェーブから<br>しっかりカールまで幅広く対応。</div>
+        </div>
+
+        <!-- トリートメント -->
+        <div class="menu-card fade-up delay-3">
+          <div class="menu-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+            </svg>
+          </div>
+          <div class="menu-card-en">treatment</div>
+          <div class="menu-card-ja">トリートメント</div>
+          <div class="menu-price">¥3,300〜</div>
+          <div class="menu-price-sub">税込</div>
+          <div class="menu-desc">ダメージ補修・艶出し・保湿。<br>髪の状態に合わせて最適な処方を。</div>
+        </div>
+      </div>
+
+      <div style="text-align:center;">
+        <a href="menu.html" class="menu-link">全メニューを見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STYLE GALLERY ===== -->
+  <section id="gallery">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="section-label fade-up">style gallery</span>
+        <h2 class="section-title-ja fade-up delay-1">スタイルギャラリー</h2>
+        <div class="section-divider centered fade-up delay-1"></div>
+        <p class="section-desc fade-up delay-2">hair atelier Linoのスタイル事例をご覧ください。</p>
+      </div>
+
+      <div class="gallery-grid fade-up delay-2">
+        <div class="gallery-item">
+          <img
+            src="salon-styling.png"
+            alt="ドライヤーで仕上げるスタイリスト"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">ヘアスタイリング</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="salon-experience.png"
+            alt="サロン体験シーン"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">サロン体験</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="salon-curl.png"
+            alt="カールスタイルの仕上がり"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">カールスタイル</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="salon-curl.png"
+            alt="カールスタイルの仕上がり"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">カールスタイル</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="salon-styling.png"
+            alt="ドライヤーで仕上げるスタイリスト"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">ヘアスタイリング</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="salon-experience.png"
+            alt="サロン体験シーン"
+            class="gallery-ph"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-text">サロン体験</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-more fade-up">
+        <a href="#instagram" class="menu-link">Instagramでさらに見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STAFF ===== -->
+  <section id="staff">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="section-label fade-up">our stylists</span>
+        <h2 class="section-title-ja fade-up delay-1">スタッフ紹介</h2>
+        <div class="section-divider centered fade-up delay-1"></div>
+        <p class="section-desc fade-up delay-2">4名のスタイリストが、あなたの理想のスタイルをお手伝いします。</p>
+      </div>
+
+      <div class="staff-grid">
+        <!-- Staff 1 -->
+        <div class="staff-card fade-up">
+          <div class="staff-photo">
+            <!-- Photo by すしぱく from ぱくたそ (pakutaso.com) -->
+            <img
+              src="staff-tanaka.png"
+              alt="スタイリスト 田中 愛"
+              class="staff-photo-ph"
+              loading="lazy"
+            >
+          </div>
+          <div class="staff-role">Director / Stylist</div>
+          <div class="staff-name-en">Ai Tanaka</div>
+          <div class="staff-name-ja">田中 愛</div>
+          <div class="staff-specialty">
+            ナチュラルカラーとパーマが得意。<br>
+            「髪が変わると気持ちも変わる」<br>
+            をモットーに丁寧な施術を心がけています。
+          </div>
+          <div style="margin-top:16px;">
+            <span class="staff-tag">カラー</span>
+            <span class="staff-tag">パーマ</span>
+            <span class="staff-tag">ショート</span>
+          </div>
+        </div>
+
+        <!-- Staff 2 -->
+        <div class="staff-card fade-up delay-1">
+          <div class="staff-photo">
+            <!-- Photo by Mavluda Tashbaeva from Pexels (Japan/Kawagoe) -->
+            <img
+              src="staff-sato.png"
+              alt="スタイリスト 佐藤 由紀"
+              class="staff-photo-ph"
+              loading="lazy"
+            >
+          </div>
+          <div class="staff-role">Stylist</div>
+          <div class="staff-name-en">Yuki Sato</div>
+          <div class="staff-name-ja">佐藤 由紀</div>
+          <div class="staff-specialty">
+            繊細なカットとヘアケアが専門。<br>
+            お客様の髪の悩みに寄り添い、<br>
+            健やかな美しさをご提案します。
+          </div>
+          <div style="margin-top:16px;">
+            <span class="staff-tag">カット</span>
+            <span class="staff-tag">ケア</span>
+            <span class="staff-tag">ロング</span>
+          </div>
+        </div>
+
+        <!-- Staff 3 -->
+        <div class="staff-card fade-up delay-2">
+          <div class="staff-photo">
+            <!-- Photo by Mavluda Tashbaeva from Pexels (Japan/Kawagoe) -->
+            <img
+              src="staff-suzuki.png"
+              alt="スタイリスト 鈴木 美香"
+              class="staff-photo-ph"
+              loading="lazy"
+            >
+          </div>
+          <div class="staff-role">Stylist</div>
+          <div class="staff-name-en">Mika Suzuki</div>
+          <div class="staff-name-ja">鈴木 美香</div>
+          <div class="staff-specialty">
+            トレンドを取り入れたスタイリング。<br>
+            ハイライトやグラデーションカラーが<br>
+            とくに得意なカラリストです。
+          </div>
+          <div style="margin-top:16px;">
+            <span class="staff-tag">ハイライト</span>
+            <span class="staff-tag">グラデ</span>
+            <span class="staff-tag">ミディアム</span>
+          </div>
+        </div>
+
+        <!-- Staff 4 -->
+        <div class="staff-card fade-up delay-3">
+          <div class="staff-photo">
+            <!-- Photo by 重村俊雄 from ぱくたそ (pakutaso.com) -->
+            <img
+              src="staff-ito.png"
+              alt="スタイリスト 伊藤 花"
+              class="staff-photo-ph"
+              loading="lazy"
+            >
+          </div>
+          <div class="staff-role">Junior Stylist</div>
+          <div class="staff-name-en">Hana Ito</div>
+          <div class="staff-name-ja">伊藤 花</div>
+          <div class="staff-specialty">
+            明るい笑顔でお出迎えします。<br>
+            スパ・ヘッドマッサージの施術も<br>
+            ご好評いただいています。
+          </div>
+          <div style="margin-top:16px;">
+            <span class="staff-tag">スパ</span>
+            <span class="staff-tag">マッサージ</span>
+            <span class="staff-tag">アシスタント</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="section-label fade-up">voice</span>
+        <h2 class="section-title-ja fade-up delay-1">お客様の声</h2>
+        <div class="section-divider centered fade-up delay-1"></div>
+        <p class="section-desc fade-up delay-2">実際にご来店いただいたお客様のご感想です。</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Review 1 -->
+        <div class="testimonial-card fade-up">
+          <div class="stars">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">
+            カウンセリングがとても丁寧で、
+            自分では気づかなかった骨格に合ったスタイルを提案してもらいました。
+            仕上がりに大満足！また絶対来ます。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" fill="white"/>
+                <path d="M4 20c0-3.9 3.6-7 8-7s8 3.1 8 7" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="testimonial-info">
+              <div class="testimonial-name">M.K 様（30代・会社員）</div>
+              <div class="testimonial-detail">カット＋カラー</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card fade-up delay-1">
+          <div class="stars">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">
+            子連れで行けるか心配でしたが、スタッフの方がとても温かく対応してくださって安心しました。
+            空間も落ち着いていて、久しぶりにゆっくりできた気がします。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" fill="white"/>
+                <path d="M4 20c0-3.9 3.6-7 8-7s8 3.1 8 7" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="testimonial-info">
+              <div class="testimonial-name">T.S 様（30代・主婦）</div>
+              <div class="testimonial-detail">カット＋トリートメント</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card fade-up delay-2">
+          <div class="stars">
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">
+            ずっとヘアカラーで傷んでいた髪が、
+            トリートメントと低ダメージカラーで見違えるほどツヤツヤになりました。
+            髪の悩みをしっかり聞いてもらえて嬉しかったです。
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" fill="white"/>
+                <path d="M4 20c0-3.9 3.6-7 8-7s8 3.1 8 7" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="testimonial-info">
+              <div class="testimonial-name">Y.N 様（40代・パート）</div>
+              <div class="testimonial-detail">カット＋カラー＋トリートメント</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACCESS ===== -->
+  <section id="access">
+    <div class="container">
+      <div>
+        <span class="section-label fade-up">access</span>
+        <h2 class="section-title-ja fade-up delay-1">アクセス</h2>
+        <div class="section-divider fade-up delay-1"></div>
+      </div>
+
+      <div class="access-grid">
+        <!-- Map -->
+        <div class="access-map fade-up">
+          <!--
+            実際の住所が決まったら、下記のiframeのsrcを
+            Google Maps の「埋め込みコード」に差し替えてください。
+            例：https://www.google.com/maps/embed?pb=...
+          -->
+          <div class="map-placeholder">
+            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+            </svg>
+            <span>Googleマップを埋め込んでください</span>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="fade-up delay-1">
+          <h3>hair atelier Lino</h3>
+          <ul class="access-detail">
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+              </svg>
+              <div>
+                <span class="label">住所</span>
+                神奈川県横浜市中区○○町1-2-3<br>
+                ○○ビル 2F
+              </div>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+              </svg>
+              <div>
+                <span class="label">電話番号</span>
+                045-XXX-XXXX
+              </div>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <div>
+                <span class="label">営業時間</span>
+                火〜土　10:00〜20:00（最終受付 19:00）<br>
+                日　　　10:00〜18:00（最終受付 17:00）<br>
+                定休日：月曜日
+              </div>
+            </li>
+            <li>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/>
+              </svg>
+              <div>
+                <span class="label">アクセス</span>
+                横浜市営地下鉄「関内駅」より徒歩5分<br>
+                JR根岸線「関内駅」より徒歩7分
+              </div>
+            </li>
+          </ul>
+
+          <div class="access-note">
+            <p>
+              近隣にコインパーキングがございます。<br>
+              お車でのご来店も可能です。詳細はお電話にてご確認ください。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTAGRAM ===== -->
+  <section id="instagram">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="section-label fade-up">instagram</span>
+        <h2 class="section-title-ja fade-up delay-1">@hair_atelier_lino</h2>
+        <div class="section-divider centered fade-up delay-1"></div>
+        <p class="section-desc fade-up delay-2">最新のスタイルや日常をInstagramで発信中。</p>
+      </div>
+
+      <!--
+        Instagram埋め込みについて：
+        実際の運用では Instafeed.js や
+        Meta の埋め込みウィジェットを使って差し替えてください。
+        以下はプレースホルダーです。
+      -->
+      <div class="instagram-grid fade-up delay-2">
+        <div class="instagram-item">
+          <img src="salon-styling.png" alt="ヘアスタイリング" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-item">
+          <img src="staff-tanaka.png" alt="スタイリスト 田中 愛" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-item">
+          <img src="salon-curl.png" alt="カールスタイル" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-item">
+          <img src="salon-experience.png" alt="サロン体験" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-item">
+          <img src="staff-sato.png" alt="スタイリスト 佐藤 由紀" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-item">
+          <img src="salon-styling.png" alt="ヘアスタイリング" class="insta-ph" loading="lazy">
+          <div class="insta-overlay">
+            <svg class="insta-icon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="instagram-follow fade-up">
+        <a href="https://instagram.com/hair_atelier_lino" target="_blank" rel="noopener noreferrer" class="btn-instagram">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+          Instagramをフォローする
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVE CTA ===== -->
+  <section id="cta">
+    <div class="container cta-content">
+      <span class="cta-en fade-up">reserve</span>
+      <h2 class="cta-title fade-up delay-1">
+        あなたのための時間を、<br>
+        予約してください。
+      </h2>
+      <p class="cta-sub fade-up delay-2">
+        初めての方も、丁寧にご案内いたします。<br>
+        まずはオンラインまたはお電話でご予約ください。
+      </p>
+      <div class="cta-buttons fade-up delay-3">
+        <a href="#" class="btn-cta-primary">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+          </svg>
+          オンライン予約（24時間対応）
+        </a>
+        <a href="contact.html" class="btn-cta-secondary">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+          </svg>
+          お問い合わせ
+        </a>
+      </div>
+      <div class="cta-tel fade-up delay-4">
+        お電話でのご予約も承っております
+        <a href="tel:045-XXX-XXXX">045-XXX-XXXX</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <!-- Brand -->
+        <div class="footer-logo-area">
+          <a href="#" class="footer-logo">hair atelier Lino</a>
+          <span class="footer-logo-sub">Yokohama Naka-ku</span>
+          <p class="footer-desc">
+            横浜中区のナチュラルヘアサロン。<br>
+            丁寧なカウンセリングと確かな技術で、<br>
+            あなたらしい美しさをご提案します。
+          </p>
+          <div class="footer-sns">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="LINE">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Nav: メニュー -->
+        <div>
+          <div class="footer-nav-title">Menu</div>
+          <ul class="footer-nav-list">
+            <li><a href="#concept">CONCEPT</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#staff">STAFF</a></li>
+          </ul>
+        </div>
+
+        <!-- Nav: 情報 -->
+        <div>
+          <div class="footer-nav-title">Info</div>
+          <ul class="footer-nav-list">
+            <li><a href="#access">ACCESS</a></li>
+            <li><a href="news.html">NEWS</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="#cta">RESERVE</a></li>
+          </ul>
+        </div>
+
+        <!-- Nav: 営業情報 -->
+        <div>
+          <div class="footer-nav-title">Hours</div>
+          <ul class="footer-nav-list" style="gap:8px;">
+            <li style="flex-direction:column;gap:4px;">
+              <a href="#" style="pointer-events:none;cursor:default;font-size:0.72rem;">
+                火〜土 10:00–20:00
+              </a>
+              <a href="#" style="pointer-events:none;cursor:default;font-size:0.72rem;">
+                日　　 10:00–18:00
+              </a>
+              <a href="#" style="pointer-events:none;cursor:default;font-size:0.72rem;color:rgba(196,168,130,0.7);">
+                月曜定休
+              </a>
+            </li>
+            <li style="margin-top:8px;">
+              <a href="tel:045-XXX-XXXX" style="color:rgba(196,168,130,0.9);font-size:0.82rem;font-family:'Cormorant Garamond',serif;letter-spacing:0.1em;">
+                045-XXX-XXXX
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2024 hair atelier Lino. All Rights Reserved.</p>
+        <div class="footer-links">
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">特定商取引法</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="back-to-top" aria-label="トップへ戻る">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
